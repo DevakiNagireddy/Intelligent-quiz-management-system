@@ -49,7 +49,7 @@ Recharts
 📦 Installation & Setup
 🔧 Backend Setup (Django)
 1. Clone the repo
-git clone https://github.com/SupriyaChikkaraddi21/quizgen.git
+git clone https://github.com/DevakiNagireddy/Intelligent-quiz-management-system.git
 cd quizgen
 
 2. Create Virtual Environment
@@ -126,7 +126,9 @@ Clean architecture for teamwork
 
 👥 Collaborators
 
-Add collaborators here once added in GitHub.
+ Devaki Nagireddy
+ Supriya Chikkaraddi
+ Lavanya
 
 📌 License
 
@@ -134,5 +136,8 @@ This project is for educational & internship purposes.
 
 💬 Contact
 
-If you need help:
-Supriya Chikkaraddi 
+
+If you have any questions, feel free to contact:
+
+Devaki Nagireddy
+GitHub: https://github.com/DevakiNagireddy
